@@ -1,0 +1,13 @@
+package hello;
+
+public class HelloWorld {
+   public static void main(String[] args) {
+      String name = "Java";
+
+      // See if an argument was passed from the command line
+      if (args.length == 1)
+         name = args[0];
+
+      System.out.println("Hello, " + name + "!");
+    }
+}
